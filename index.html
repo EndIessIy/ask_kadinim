@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sevgi'ye Aşk Mektubu</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Georgia', serif;
+            background: linear-gradient(135deg, #ffafbd, #ffc3a0);
+            color: #5d3a3a;
+            line-height: 1.6;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 900px;
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            overflow: hidden;
+            position: relative;
+        }
+        
+        .header {
+            background: linear-gradient(to right, #e66465, #9198e5);
+            padding: 30px;
+            text-align: center;
+            color: white;
+            position: relative;
+        }
+        
+        .header h1 {
+            font-size: 2.8rem;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        }
+        
+        .header p {
+            font-size: 1.2rem;
+            font-style: italic;
+        }
+        
+        .heart {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            font-size: 2rem;
+            animation: heartbeat 1.5s infinite;
+        }
+        
+        @keyframes heartbeat {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.2); }
+            100% { transform: scale(1); }
+        }
+        
+        .content {
+            padding: 40px;
+        }
+        
+        .message {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+            text-align: justify;
+            background: #fff5f5;
+            padding: 20px;
+            border-radius: 10px;
+            border-left: 5px solid #e66465;
+        }
+        
+        .quote-section {
+            margin: 30px 0;
+            text-align: center;
+        }
+        
+        .quote {
+            font-size: 1.5rem;
+            font-style: italic;
+            color: #e66465;
+            margin: 20px 0;
+            padding: 15px;
+            border-radius: 10px;
+            background: #fff;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        .image-gallery {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            margin: 40px 0;
+        }
+        
+        .image-item {
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+        }
+        
+        .image-item:hover {
+            transform: translateY(-5px);
+        }
+        
+        .image-item img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            display: block;
+        }
+        
+        .image-caption {
+            padding: 10px;
+            text-align: center;
+            background: #f8f8f8;
+            font-style: italic;
+            color: #e66465;
+        }
+        
+        .signature {
+            text-align: right;
+            margin-top: 40px;
+            font-size: 1.3rem;
+            font-weight: bold;
+            color: #e66465;
+        }
+        
+        .footer {
+            background: #f8f8f8;
+            padding: 20px;
+            text-align: center;
+            font-size: 0.9rem;
+            color: #888;
+            border-top: 1px solid #eee;
+        }
+        
+        .rose {
+            position: absolute;
+            bottom: 10px;
+            left: 20px;
+            font-size: 1.5rem;
+            transform: rotate(-30deg);
+        }
+        
+        @media (max-width: 768px) {
+            .image-gallery {
+                grid-template-columns: 1fr;
+            }
+            
+            .header h1 {
+                font-size: 2rem;
+            }
+            
+            .content {
+                padding: 20px;
+            }
+            
+            .quote {
+                font-size: 1.2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="heart">❤️</div>
+            <h1>Sevgi'ye</h1>
+            <p>Kalbinin her atışı benim için bir melodi...</p>
+        </div>
+        
+        <div class="content">
+            <div class="message">
+                <p>Sevgili Sevgi,</p>
+                <p>Seni ilk gördüğüm andan beri hayatımın anlamı değişti. Gözlerinde kaybolduğum o ilk bakış, hayatımdaki en güzel andı. Adın gibi, sevgin hayatıma anlam kattı.</p>
+                <p>Seninle geçirdiğim her an, bir ömre bedel. Kahkahaların, gülüşün, en küçük hareketlerin bile bana ilham veriyor. Seni sevmek, hayatımdaki en güzel şey.</p>
+            </div>
+            
+            <div class="image-gallery">
+                <div class="image-item">
+                    <img src="https://images.unsplash.com/photo-1518568814500-bf0f8d125f46?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="Romantik Çift">
+                    <div class="image-caption">Seninle olmak hayalimdi</div>
+                </div>
+                <div class="image-item">
+                    <img src="https://images.unsplash.com/photo-1511895426328-dc8714191300?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="Aşk ve Kalpler">
+                    <div class="image-caption">Kalbim hep seninle</div>
+                </div>
+                <div class="image-item">
+                    <img src="https://images.unsplash.com/photo-1548142813-348fbc78914c?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="Güzel Anılar">
+                    <div class="image-caption">En güzel anılarımız</div>
+                </div>
+                <div class="image-item">
+                    <img src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="Birlikte Gelecek">
+                    <div class="image-caption">Birlikte nice güzel günlere</div>
+                </div>
+            </div>
+            
+            <div class="quote-section">
+                <div class="quote">"Seni seviyorum diyebilmek, nefes alabiliyor olmak kadar doğal geliyor bana."</div>
+                <div class="quote">"Aşk, senin adınla anlam buldu. Sevgi'siz bir Mustafa eksik kalırdı."</div>
+                <div class="quote">"Gözlerin yıldızları söndürecek kadar parlıyor, kalbimse senin için atıyor."</div>
+            </div>
+            
+            <div class="message">
+                <p>Biliyor musun, bazen seni düşünürken zamanın durduğunu hissediyorum. Öyle bir an geliyor ki, seninle olmanın verdiği mutluluk her şeyin önüne geçiyor.</p>
+                <p>Hayat bana seni verdiği için ne kadar şanslı olduğumu her gün daha iyi anlıyorum. Seninle bir ömür geçirmek, en büyük hayalim.</p>
+                <p>Unutma ki, seni seviyorum ve bu sevgi her geçen gün daha da büyüyor. Sen benim için sadece bir sevgili değil, aynı zamanda en iyi arkadaşım, sırdaşım ve hayat yoldaşımsın.</p>
+            </div>
+            
+            <div class="signature">
+                Seni seven,<br>
+                Mustafa
+            </div>
+            
+            <div class="rose">🌹</div>
+        </div>
+        
+        <div class="footer">
+            <p>Bu sayfa sadece Sevgi için hazırlanmıştır. Tüm hakları aşka aittir.</p>
+        </div>
+    </div>
+</body>
+</html>
